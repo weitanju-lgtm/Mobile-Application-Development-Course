@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ActivityA"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/editText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="请输入消息"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/btnStartB"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="启动ActivityB并传值"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/btnBindService"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="绑定Service"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnUnbindService"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="解绑Service"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnSendToService"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="发送消息到Service"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnGetFromService"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="从Service获取消息"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Service消息显示区域"
+        android:textSize="16sp"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>
