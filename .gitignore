@@ -1,0 +1,20 @@
+# Android SDK (本地环境，不应上传)
+sdk/
+
+# 压缩包
+*.zip
+*.rar
+*.7z
+
+# Word 文档
+*.docx
+
+# Android Studio 安装目录
+Androidstudio/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器配置（各项目已有单独 .gitignore）
+.idea/
